@@ -1,0 +1,11 @@
+{
+    "name": "com.delanordsquares.claude-code-window",
+    "version": "1.3.0",
+    "displayName": "Claude Code Window",
+    "description": "Claude Code inside the Unity Editor: tabbed consoles per topic, send selection or picked components to Claude, toolbar button with account profiles.",
+    "unity": "6000.3",
+    "author": {
+        "name": "Delanord Squares"
+    },
+    "dependencies": {}
+}
